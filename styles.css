@@ -1,0 +1,36 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+fieldset.visible {
+    display: block;
+    transition: all 0.3s ease-in-out;
+}
+
+body{
+    background-color: rgb(236, 194, 149);
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+header{
+    background-color:antiquewhite;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100% ;
+    height: 150px;
+}
+button{
+    background-color: chocolate;
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Café ESSEGUIFA</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  </head>
+  <body>
+    <header>
+      <img
+        src="../images/logo_ess.png"
+        height="150px"
+        width="150px"
+        alt="Logo du café"
+      />
+    </header>
+    <br /><br /><br />
+    <section class="slideshow">
+      <img
+        src="../images/Capture d'écran 2025-05-12 204229.png"
+        height="550px"
+        width="1450px"
+        class="slide"
+      />
+      <img
+        src="../images/photo2.png"
+        height="550px"
+        width="1450px"
+        class="slide"
+      />
+      <img
+        src="../images/photo3.png"
+        height="550px"
+        width="1450px"
+        class="slide"
+      />
+    </section>
+
+    <section class="buttons">
+      <br />
+      <button onclick="window.location.href='reservation.html'">
+        <h2>Réserver</h2></button
+      ><br />
+      <br /><br />
+      <button onclick="window.location.href='menu.html'">
+        <h2>Voir le menu</h2>
+      </button>
+    </section>
+
+    <script>
+      let index = 0;
+      const slides = document.querySelectorAll(".slide");
+      function showSlides() {
+        slides.forEach((slide, i) => {
+          slide.style.display = i === index ? "block" : "none";
+        });
+        index = (index + 1) % slides.length;
+      }
+
+      setInterval(showSlides, 3000);
+
+      document.querySelectorAll("legend").forEach((legend) => {
+        legend.addEventListener("click", () => {
+          let fieldset = legend.parentElement;
+          fieldset.classList.toggle("visible");
+        });
+      });
+    </script>
+    <div><h1>Ou nous trouver ?</h1></div>
+
+    <div id="map" style="height: 400px"></div>
+
+    <script>
+      var map = L.map("map").setView([33.918, 8.133], 15);
+
+      L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: "© OpenStreetMap",
+      }).addTo(map);
+
+      L.marker([33.918, 8.133])
+        .addTo(map)
+        .bindPopup("Café - W4CQ+Q3M, Av. de Kairouan, Tozeur 2200")
+        .openPopup();
+    </script>
+  </body>
+</html>

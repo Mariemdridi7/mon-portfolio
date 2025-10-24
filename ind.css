@@ -1,0 +1,68 @@
+body{
+    background-repeat:repeat;
+    background-position:50% 50% 50%;
+    background-size: 420px 420px;
+    text-align: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300vh;
+
+}
+header{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: larger;
+    color: ²aliceblue;
+}
+
+#cen{
+    background: linear-gradient( 109.6deg,  rgb(16, 55, 138) 11.2%, rgb(2, 13, 44) 100.6% );
+    color: white;
+    text-align: center;
+    padding: 20px; 
+    border-radius: 10px; 
+}
+
+#logo{
+    width: 100%;
+    height: 100%;
+}
+fieldset{
+    background-color: cornflowerblue;
+    text-align: center;
+    width: 30%;
+    height: 100%;
+}
+#em{
+background-color: rgb(25, 25, 166);
+color: white;
+}
+#em:hover{
+    font-size:x-large;
+    }
+#nt{
+background-color: rgb(0, 0, 109);
+color: white;
+font-weight: bolder;
+}
+#nt:hover{
+font-size:x-large;
+}
+#l{
+    line-height: 20%;
+}
+#f{
+background-color: rgb(36, 36, 249);
+color: white;
+}
+#f:hover{
+    font-size:x-large;
+    }
+#ins{
+background-color: deeppink;
+color: white;
+}
+#ins:hover{
+    font-size:x-large;
+    }

@@ -1,0 +1,14 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+fieldset{
+    background: linear-gradient( 109.6deg,  rgb(16, 55, 138) 11.2%, rgb(2, 13, 44) 100.6% );
+    color: white;
+    text-align: center;
+    padding: 20px; 
+    border-radius: 10px;
+    position: sticky; 
+    
+  }
